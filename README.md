@@ -57,7 +57,13 @@ Je travaille également les fondamentaux de la programmation orientée objet, le
 
 ## Mes projets sur GitHub
 
-De nouveaux projets seront présentés prochainement.
+### Atelier Matière — Site vitrine pour le bâtiment
+
+Site de démonstration responsive pour une entreprise fictive de rénovation et de construction. Présentation des prestations, galerie de réalisations et formulaire de demande de devis en mode démonstration.
+
+**Technologies :** React · TypeScript · Tailwind CSS · Vite
+
+[![Voir le site](https://img.shields.io/badge/D%C3%A9monstration-166534?style=flat-square&logo=vercel&logoColor=white)](https://construction-website-alpha-six.vercel.app/) [![Code source](https://img.shields.io/badge/Code%20source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Justinmlnr/construction-website)
 
 ## Collaborations
 
