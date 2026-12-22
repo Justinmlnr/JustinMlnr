@@ -20,7 +20,7 @@ Je développe des solutions numériques conçues pour simplifier le quotidien de
 
 ## À propos de moi
 
-Après un an d'études en développement informatique, je poursuis mon apprentissage du développement full-stack à travers des projets concrets.
+Après deux ans d'études en développement informatique, je poursuis mon apprentissage du développement full-stack à travers des projets concrets.
 
 Mon objectif : créer des logiciels simples à utiliser, fiables et adaptés aux besoins réels des professionnels. Je m'intéresse particulièrement au développement d'applications web, à l'automatisation et à l'optimisation des processus métier.
 
