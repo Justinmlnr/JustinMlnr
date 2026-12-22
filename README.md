@@ -4,7 +4,7 @@
 
 **Développement web · Automatisation · SaaS**
 
-Je construis des outils numériques utiles aux entreprises, en associant le développement logiciel à l'intelligence artificielle.
+Je développe des solutions numériques conçues pour simplifier le quotidien des entreprises et améliorer leur efficacité.
 
 [Découvrir mes projets sur GitHub](https://github.com/Justinmlnr)
 
@@ -22,7 +22,7 @@ Je construis des outils numériques utiles aux entreprises, en associant le dév
 
 Après un an d'études en développement informatique, je poursuis mon apprentissage du développement full-stack à travers des projets concrets.
 
-Mon objectif : créer des logiciels simples à utiliser, fiables et adaptés aux besoins réels des professionnels. Je m'intéresse particulièrement à l'automatisation, aux applications web et à l'utilisation de l'IA dans les workflows métier.
+Mon objectif : créer des logiciels simples à utiliser, fiables et adaptés aux besoins réels des professionnels. Je m'intéresse particulièrement au développement d'applications web, à l'automatisation et à l'optimisation des processus métier.
 
 ## Projet principal — ERP SaaS pour le bâtiment
 
@@ -35,7 +35,7 @@ Mon objectif : créer des logiciels simples à utiliser, fiables et adaptés aux
 | Devis, factures et acomptes | Suivi des travaux et rapports |
 | Suivi des impayés | Planning des équipes |
 | Gestion des achats | Calcul de la rentabilité |
-| Intégrations comptables | Automatisations assistées par IA |
+| Intégrations comptables | Automatisation des processus métier |
 
 ## Ma progression technique
 
