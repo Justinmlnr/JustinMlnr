@@ -11,6 +11,7 @@ Je développe des solutions numériques conçues pour simplifier le quotidien de
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white)
 
@@ -41,7 +42,7 @@ Mon objectif : créer des logiciels simples à utiliser, fiables et adaptés aux
 
 **Bases acquises**
 
-Python · PHP · Java · HTML · CSS
+Python · PHP · Java · JavaScript · HTML · CSS
 
 **Technologies que j'approfondis pour mes projets**
 
@@ -56,14 +57,7 @@ Je travaille également les fondamentaux de la programmation orientée objet, le
 
 ## Mes projets sur GitHub
 
-| Dépôt | Technologie |
-| :--- | :--- |
-| [shoplaravel](https://github.com/Justinmlnr/shoplaravel) | PHP / Blade |
-| [javascript](https://github.com/Justinmlnr/javascript) | JavaScript |
-| [Java](https://github.com/Justinmlnr/Java) | Java |
-| [tests_unitaires_JAVA-](https://github.com/Justinmlnr/tests_unitaires_JAVA-) | Java / tests unitaires |
-
-[**Voir tous mes dépôts →**](https://github.com/Justinmlnr?tab=repositories)
+De nouveaux projets seront présentés prochainement.
 
 ## Collaborations
 
